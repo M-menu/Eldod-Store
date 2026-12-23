@@ -11,5 +11,5 @@ const PROFILE_LINKS = {
   facebook:  "https://www.facebook.com/share/1A9gQ7uvMw/?mibextid=wwXIfr",
   location:  "https://maps.app.goo.gl/89oJjT2ezEFjiN1w5?g_st=ipc",
   instapay:  "",   // رابط إنستاباي — ضيفه هنا
-  phone:     ""    // رقم الهاتف بصيغة دولية، مثال +201012345678
+  phone:     "phone: ["+201119009042", "+201100912121 "]"    // رقم الهاتف بصيغة دولية، مثال +201012345678
 };
